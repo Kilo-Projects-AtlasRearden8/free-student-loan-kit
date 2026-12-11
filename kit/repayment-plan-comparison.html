@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repayment-Plan Comparison — Free Student Loan Kit</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="kit-page">
+<header>
+<h1>Repayment-Plan Comparison</h1>
+<p class="subtitle">Compare federal repayment plans side by side, then run your own numbers.</p>
+</header>
+
+<p class="disclaimer"><strong>Education only — not financial advice.</strong> Payment amounts are estimates. Official amounts come from your servicer and StudentAid.gov's Loan Simulator. This sheet does not tell you which plan to choose.</p>
+
+<form>
+<p>Federal plans fall into two groups: standard plans (fixed schedule) and income-driven plans (payment based on income and family size). Fill out "Your numbers" below, then compare what each plan might cost you per month.</p>
+
+<div class="no-print"><button class="print" onclick="window.print()">Print this page</button></div>
+
+<h2>Plan comparison at a glance</h2>
+<table>
+<thead>
+<tr><th style="width:14%">Plan</th><th style="width:17%">Best for</th><th style="width:22%">How the payment is set</th><th style="width:15%">Repayment term</th><th style="width:14%">Forgiveness</th><th>Notes</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Standard 10-year</strong></td><td>Borrowers who can afford a fixed payment and want to pay less interest overall</td><td>Fixed amount over 10 years</td><td>10 years</td><td>None (paid in full at end)</td><td>Highest monthly payment, lowest total interest.</td></tr>
+<tr><td><strong>Graduated</strong></td><td>Borrowers expecting income to rise steadily</td><td>Starts low, increases every 2 years</td><td>10 years</td><td>None</td><td>More interest than standard over time.</td></tr>
+<tr><td><strong>Extended 25-year</strong></td><td>Borrowers with larger balances needing lower fixed payments</td><td>Fixed or graduated over 25 years</td><td>25 years</td><td>None</td><td>Lower payment, much more total interest.</td></tr>
+<tr><td><strong>SAVE</strong></td><td>Low- and middle-income borrowers; interest subsidy helps balance not grow</td><td>Percentage of discretionary income; $0 possible</td><td>20–25 years</td><td>Remaining balance after term</td><td>Unpaid interest subsidy may apply. Check current status at StudentAid.gov.</td></tr>
+<tr><td><strong>PAYE</strong></td><td>Newer borrowers with partial financial hardship</td><td>10% of discretionary income, capped at standard payment</td><td>20 years</td><td>Remaining balance after 20 years</td><td>Must be a new borrower on/after Oct 1, 2007 and have a disbursement on/after Oct 1, 2011.</td></tr>
+<tr><td><strong>IBR</strong></td><td>Borrowers with high debt relative to income</td><td>10–15% of discretionary income, capped at standard payment</td><td>20–25 years</td><td>Remaining balance after term</td><td>Percentage depends on when you borrowed.</td></tr>
+</tbody>
+</table>
+
+<p class="footnote">Terms and availability change. Confirm current details at StudentAid.gov before making a decision.</p>
+
+<h2>Your numbers (worksheet)</h2>
+<table>
+<tr><th style="width:34%">Current loan balance</th><td><input type="number" step="0.01" min="0" placeholder="0.00"></td></tr>
+<tr><th style="width:34%">Weighted average interest rate (%)</th><td><input type="number" step="0.01" min="0" placeholder="0.00"></td></tr>
+<tr><th style="width:34%">Family size</th><td><input type="number" step="1" min="1" placeholder="1"></td></tr>
+<tr><th style="width:34%">Adjusted gross income (most recent tax return)</th><td><input type="number" step="0.01" min="0" placeholder="0.00"></td></tr>
+</table>
+
+<table>
+<thead>
+<tr><th style="width:50%">Plan</th><th>Your estimated monthly payment (fill in after using the Loan Simulator)</th></tr>
+</thead>
+<tbody>
+<tr><td>Standard 10-year</td><td><input type="number" step="0.01" min="0" placeholder="0.00"></td></tr>
+<tr><td>Graduated</td><td><input type="number" step="0.01" min="0" placeholder="0.00"></td></tr>
+<tr><td>Extended 25-year</td><td><input type="number" step="0.01" min="0" placeholder="0.00"></td></tr>
+<tr><td>SAVE</td><td><input type="number" step="0.01" min="0" placeholder="0.00"></td></tr>
+<tr><td>PAYE</td><td><input type="number" step="0.01" min="0" placeholder="0.00"></td></tr>
+<tr><td>IBR</td><td><input type="number" step="0.01" min="0" placeholder="0.00"></td></tr>
+</tbody>
+</table>
+
+<h3>How to choose (education only)</h3>
+<ul>
+<li>If you want the loan gone fastest and can afford it: Standard 10-year usually costs least in interest.</li>
+<li>If your income is low relative to your debt: an income-driven plan (SAVE, PAYE, IBR) can lower the monthly payment, sometimes to $0.</li>
+<li>If you work for a qualifying government or nonprofit employer: an income-driven plan plus PSLF certification may lead to forgiveness after 120 qualifying payments.</li>
+<li>Income-driven plans require you to recertify your income and family size every year — missing recertification can raise your payment.</li>
+</ul>
+
+<p class="credit">Free Student Loan Kit &middot; repayment-plan comparison &middot; Credit: Asdale Dynamics, LLC &middot; Education only, not financial advice.</p>
+</form>
+</div>
+</body>
+</html>

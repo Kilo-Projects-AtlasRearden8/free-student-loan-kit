@@ -1,0 +1,58 @@
+/* Free Student Loan Kit — Asdale Dynamics, LLC */
+:root {
+  --ink: #1f2937;
+  --muted: #6b7280;
+  --line: #cbd5e1;
+  --paper: #ffffff;
+  --accent: #0f6b6b;
+  --accent-soft: #e3f2f1;
+  --row: #f8fafc;
+}
+* { box-sizing: border-box; }
+html { line-height: 1.5; }
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink); background: #f4f6f8; margin: 0; padding: 20px; font-size: 14px;
+}
+.kit-page {
+  max-width: 860px; margin: 0 auto; background: var(--paper);
+  border: 1px solid var(--line); border-radius: 8px; padding: 24px 28px;
+}
+header { border-bottom: 3px solid var(--accent); padding-bottom: 12px; margin-bottom: 20px; }
+h1 { font-size: 23px; margin: 0 0 4px 0; letter-spacing: -0.01em; }
+h2 { font-size: 18px; margin: 22px 0 8px 0; border-bottom: 1px solid var(--line); padding-bottom: 5px; }
+h3 { font-size: 15px; margin: 16px 0 7px 0; }
+p, li { margin: 6px 0; }
+.subtitle { color: var(--muted); font-size: 13px; }
+.disclaimer {
+  background: var(--accent-soft); border-left: 4px solid var(--accent);
+  padding: 10px 14px; font-size: 12.5px; margin: 16px 0;
+}
+.disclaimer strong { color: var(--accent); }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13px; }
+th { background: #f1f5f9; border: 1px solid var(--line); padding: 7px 9px; text-align: left; font-weight: 600; font-size: 12.5px; }
+td { border: 1px solid var(--line); padding: 7px 9px; height: 42px; vertical-align: top; }
+tr:nth-child(even) td { background: var(--row); }
+input, select, textarea {
+  width: 100%; padding: 6px 8px; border: 1px solid var(--line); border-radius: 4px;
+  background: #fff; font: inherit; font-size: 13px;
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+.credit { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line); margin-top: 26px; padding-top: 12px; }
+.no-print { margin-top: 18px; text-align: center; }
+button.print {
+  background: var(--accent); color: #fff; border: none; padding: 10px 20px; border-radius: 6px;
+  font: inherit; font-weight: 600; font-size: 13px; cursor: pointer;
+}
+button.print:hover { filter: brightness(0.92); }
+.footnote { font-size: 12px; color: var(--muted); margin-top: 10px; }
+@media print {
+  body { padding: 0; background: #fff; }
+  .kit-page { width: 100%; max-width: none; border: none; box-shadow: none; padding: 0; }
+  .no-print { display: none !important; }
+  header { border-bottom: 2px solid var(--accent); padding-bottom: 10px; margin-bottom: 16px; }
+  tr { page-break-inside: avoid; }
+  td { height: 38px; }
+  input, select, textarea { border: none; border-bottom: 1px solid var(--ink); background: transparent !important; box-shadow: none; }
+  .footnote { display: none; }
+}

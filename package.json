@@ -1,0 +1,10 @@
+{
+  "name": "free-student-loan-kit",
+  "version": "1.0.0",
+  "description": "Fillable, printable, account-free Markdown and HTML kit for federal student-loan borrowers: loan log, repayment-plan comparison, forgiveness-form tracker, and payment calendar. Education only, not financial advice. Credit: Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
