@@ -88,3 +88,51 @@ describe('Markdown guides', () => {
     }
   });
 });
+
+describe('README', () => {
+  const readme = read(path.join(root, 'README.md'));
+
+  test('has a Usage section with copy-paste commands', () => {
+    assert.ok(/^## Usage$/m.test(readme), 'README missing Usage section');
+    assert.ok(/```bash/.test(readme), 'README missing copy-paste commands');
+  });
+
+  test('credits Asdale Dynamics, LLC', () => {
+    assert.ok(/Asdale Dynamics, LLC/.test(readme), 'README missing credit');
+  });
+});
+
+describe('LICENSE', () => {
+  const license = read(path.join(root, 'LICENSE'));
+
+  test('has exact copyright line', () => {
+    assert.ok(
+      license.includes('Copyright (c) 2026 Asdale Dynamics, LLC'),
+      'LICENSE missing exact copyright line'
+    );
+  });
+});
+
+describe('no placeholder or stub content', () => {
+  const check = (file) => {
+    const text = read(file);
+    const lines = text.split('\n');
+    for (let i = 0; i < lines.length; i++) {
+      const lower = lines[i].toLowerCase();
+      assert.ok(
+        !/todo|fixme|xxx|lorem ipsum|placeholder content|coming soon|not implemented/.test(lower),
+        `${file}:${i + 1} contains stub/placeholder content`
+      );
+    }
+  };
+
+  test('markdown guides are free of stubs and placeholders', () => {
+    const guides = fs.readdirSync(kit).filter((f) => f.endsWith('.md'));
+    for (const g of guides) check(path.join(kit, g));
+  });
+
+  test('README and STATUS are free of stubs and placeholders', () => {
+    check('README.md');
+    check('STATUS.md');
+  });
+});
